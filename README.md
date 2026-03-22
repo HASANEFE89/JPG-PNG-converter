@@ -1,7 +1,7 @@
 
 Bu proje, JPG ve PNG formatları arasında dönüşüm yapabilen basit bir Python programıdır. Komut satırı üzerinden çalışmaktadır..
 
-## ne yapar
+## ne işe yarar
 
 * Bir resim dosyasını alır(bilgisayar üzerinideki adresi vasıtasyıla resim sisteme girilir)
 * JPG veya PNG formatına dönüştürür
